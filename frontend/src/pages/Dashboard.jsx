@@ -52,9 +52,20 @@ export default function Dashboard({ email, setEmail }) {
   if (loading)
     return (
       <div style={styles.centered}>
-        <div style={styles.loadingDot} />
-        <p style={{ color: "var(--text-secondary)", marginTop: "16px" }}>
-          Loading your dashboard...
+        <div style={styles.loadingWrapper}>
+          <div style={styles.loadingRing} />
+          <div style={styles.loadingLogo}>
+            <div style={styles.logoDot} />
+          </div>
+        </div>
+        <p
+          style={{
+            color: "var(--text-secondary)",
+            marginTop: "24px",
+            fontSize: "14px",
+          }}
+        >
+          Connecting to your inbox...
         </p>
       </div>
     );
@@ -582,4 +593,20 @@ const styles = {
   docBannerTitle: { fontSize: "13px", fontWeight: "600", marginBottom: "2px" },
   docBannerSub: { fontSize: "12px", color: "var(--text-secondary)" },
   docBannerArrow: { fontSize: "16px", color: "var(--text-secondary)" },
+  loadingWrapper: {
+    position: "relative",
+    width: "56px",
+    height: "56px",
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  loadingRing: {
+    position: "absolute",
+    inset: 0,
+    borderRadius: "50%",
+    border: "2px solid rgba(255,255,255,0.08)",
+    borderTopColor: "#2563eb",
+    animation: "spin 1s linear infinite",
+  },
 };

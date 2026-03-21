@@ -67,3 +67,19 @@ button {
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid var(--glass-border);
 }
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
