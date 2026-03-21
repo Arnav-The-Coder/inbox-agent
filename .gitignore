@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+backend/.env
+backend/credentials.json
+backend/credentials_web.json
+backend/token.json
+frontend/node_modules/
+frontend/dist/
+frontend/.env.development
+frontend/.env.production
