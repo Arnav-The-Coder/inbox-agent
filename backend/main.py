@@ -22,7 +22,7 @@ async def lifespan(app: FastAPI):
     asyncio.create_task(run_worker())
     yield
 
-app = FastAPI(lifespan=lifespan)
+app = FastAPI(lifespan=lifespan, redirect_slashes=False)
 
 app.include_router(auth_router) # This is the router we created in auth.py.
 app.include_router(routes_router) # This is the router we created in router.py.
