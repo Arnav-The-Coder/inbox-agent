@@ -9,8 +9,21 @@ from googleapiclient.discovery import build
 from google_auth_oauthlib.flow import Flow
 from database import users_collection
 from dotenv import load_dotenv
+import json
+import tempfile
 
 load_dotenv()
+
+# Load credentials from environment variable on Render, fall back to file locally.
+credentials_json = os.getenv("GOOGLE_CREDENTIALS_WEB")
+if credentials_json:
+    # Write to a temp file because Flow requires a file path
+    tmp = tempfile.NamedTemporaryFile(mode='w', suffix='.json', delete=False)
+    tmp.write(credentials_json)
+    tmp.close()
+    CREDENTIALS_FILE = tmp.name
+else:
+    CREDENTIALS_FILE = "credentials_web.json"
 
 FRONTEND_URL = os.getenv("FRONTEND_URL", "http://localhost:5173")
 BACKEND_URL = os.getenv("BACKEND_URL", "http://localhost:8000")
@@ -49,7 +62,7 @@ def generate_code_challenge(verifier):
 @router.get("/auth/login")
 async def login():
     flow = Flow.from_client_secrets_file(
-        "credentials_web.json",
+        CREDENTIALS_FILE,
         scopes=SCOPES,
         redirect_uri=f"{BACKEND_URL}/auth/callback"
     )
@@ -78,7 +91,7 @@ async def callback(code: str, state: str):
     code_verifier = pending_verifiers.pop(state, None)
 
     flow = Flow.from_client_secrets_file(
-        "credentials_web.json",
+        CREDENTIALS_FILE,
         scopes=SCOPES,
         redirect_uri=f"{BACKEND_URL}/auth/callback",
         state=state
