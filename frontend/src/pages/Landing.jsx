@@ -72,6 +72,17 @@ export default function Landing() {
             color="#6325eb"
           />
         </div>
+        <p
+          style={{
+            fontSize: "12px",
+            color: "var(--text-secondary)",
+            marginTop: "40px",
+          }}
+        >
+          <a href="/privacy" style={{ color: "var(--text-secondary)" }}>
+            Privacy Policy
+          </a>
+        </p>
       </main>
     </div>
   );

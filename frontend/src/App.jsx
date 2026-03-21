@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Landing from "./pages/Landing";
 import Dashboard from "./pages/Dashboard";
 import { useState, useEffect } from "react";
+import Privacy from "./pages/Privacy";
 
 export default function App() {
   const [email, setEmail] = useState(localStorage.getItem("userEmail") || null);
@@ -27,6 +28,7 @@ export default function App() {
           path="/auth/success"
           element={<AuthSuccess setEmail={setEmail} />}
         />
+        <Route path="/privacy" element={<Privacy />} />
       </Routes>
     </BrowserRouter>
   );
