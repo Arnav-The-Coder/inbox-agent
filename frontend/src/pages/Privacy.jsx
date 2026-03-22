@@ -9,7 +9,7 @@ export default function Privacy() {
       <nav style={styles.nav}>
         <a href="/" style={styles.logo}>
           <div style={styles.logoDot} />
-          InboxAI
+          Inbox Agent
         </a>
       </nav>
 
@@ -22,13 +22,14 @@ export default function Privacy() {
 
         <div style={styles.grid}>
           <Section number="01" title="Overview" color="#2563eb">
-            InboxAI is an AI-powered email management tool that connects to your
-            Gmail account to help you manage your inbox automatically. We take
-            your privacy seriously and are committed to protecting your data.
+            Inbox Agent is an AI-powered email management tool that connects to
+            your Gmail account to help you manage your inbox automatically. We
+            take your privacy seriously and are committed to protecting your
+            data.
           </Section>
 
           <Section number="02" title="What data we access" color="#0ea5e9">
-            InboxAI accesses your Gmail inbox to read unread emails, create
+            Inbox Agent accesses your Gmail inbox to read unread emails, create
             draft replies, and mark emails as read. We access Google Docs to
             save email summaries on your behalf. We do not access any other
             Google services.
@@ -42,19 +43,19 @@ export default function Privacy() {
           </Section>
 
           <Section number="04" title="How we use your data" color="#0ea5e9">
-            Your data is used solely to provide the InboxAI service. We do not
-            sell, share, or use your data for advertising. Your Gmail data is
-            never used to train AI models.
+            Your data is used solely to provide the Inbox Agent service. We do
+            not sell, share, or use your data for advertising. Your Gmail data
+            is never used to train AI models.
           </Section>
 
           <Section number="05" title="Data retention" color="#2563eb">
             You can revoke access at any time through your Google Account
-            settings at myaccount.google.com. This immediately stops InboxAI
+            settings at myaccount.google.com. This immediately stops Inbox Agent
             from accessing your Gmail and all stored tokens become invalid.
           </Section>
 
           <Section number="06" title="Third party services" color="#0ea5e9">
-            InboxAI uses MongoDB Atlas for database storage, Groq for AI
+            Inbox Agent uses MongoDB Atlas for database storage, Groq for AI
             inference, and Render for hosting. Each service has its own privacy
             policy and security standards.
           </Section>

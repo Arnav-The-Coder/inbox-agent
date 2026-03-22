@@ -86,7 +86,7 @@ export default function Dashboard({ email, setEmail }) {
       <nav style={styles.nav}>
         <div style={styles.logo}>
           <div style={styles.logoDot} />
-          InboxAI
+          Inbox Agent
         </div>
         <div style={styles.navRight}>
           <div style={styles.statusPill}>

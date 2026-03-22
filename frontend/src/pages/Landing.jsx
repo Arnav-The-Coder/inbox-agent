@@ -19,7 +19,7 @@ export default function Landing() {
       <nav style={styles.nav}>
         <div style={styles.logo}>
           <div style={styles.logoDot} />
-          InboxAI
+          Inbox Agent
         </div>
       </nav>
 
@@ -36,8 +36,8 @@ export default function Landing() {
         </h1>
 
         <p style={styles.subtitle}>
-          InboxAI reads your emails, drafts replies, summarizes what matters,
-          and ignores the noise — automatically, every 5 minutes.
+          Inbox Agent reads your emails, drafts replies, summarizes what
+          matters, and ignores the noise — automatically, every 5 minutes.
         </p>
 
         <button

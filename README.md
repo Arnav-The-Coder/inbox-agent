@@ -1,4 +1,4 @@
-# InboxAI
+# Inbox Agent
 
 An intelligent email management agent that automatically processes your Gmail inbox — drafting replies, summarizing important emails, and filtering out noise.
 
@@ -75,7 +75,7 @@ Visit `http://localhost:5173` and connect your Gmail account.
 ## Project structure
 
 ```
-inboxai/
+inbox_agent/
 ├── backend/
 │   ├── agent.py        # LangGraph agent — classification, drafting, summarization
 │   ├── auth.py         # Google OAuth 2.0 flow
